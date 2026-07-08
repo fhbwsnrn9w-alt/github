@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "DM Sans", "PingFang SC", "Noto Sans SC", sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #2D3436;
+  background-color: #FDFBF7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Playfair Display", "Noto Serif SC", serif;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #1B4332;
+}
+
+::selection {
+  background-color: rgba(224, 122, 95, 0.25);
+  color: #1B4332;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(27, 67, 50, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(27, 67, 50, 0.35);
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-forest text-white px-6 py-3 rounded-xl font-medium transition-all duration-200;
+  }
+  .btn-primary:hover {
+    @apply shadow-elevated -translate-y-0.5;
+  }
+  .btn-accent {
+    @apply bg-coral text-white px-6 py-3 rounded-xl font-medium transition-all duration-200;
+  }
+  .btn-accent:hover {
+    @apply shadow-elevated -translate-y-0.5;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-card transition-all duration-300;
+  }
+  .card:hover {
+    @apply shadow-elevated -translate-y-2;
+  }
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+}
